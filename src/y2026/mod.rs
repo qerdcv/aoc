@@ -1,0 +1,11 @@
+mod d01;
+mod d02;
+mod d03;
+mod d04;
+
+pub static LOOKUP: [(fn(&str) -> i64, fn(&str) -> i64); 4] = [
+    (d01::p1, d01::p2),
+    (d02::p1, d02::p2),
+    (d03::p1, d03::p2),
+    (d04::p1, d04::p2),
+];

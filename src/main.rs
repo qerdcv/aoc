@@ -17,7 +17,7 @@ fn main() -> Result<(), Box<dyn Error>> {
 
     let path = format!("input/y{}/d{:02}.txt", year, day);
     dbg!(&path);
-    let input = std::fs::read_to_string(path)?;
+    let input = std::fs::read_to_string(path)?.trim().to_string();
 
     let highlight_seq = "\x1b[30;47m";
     let res = "\x1b[0m";
