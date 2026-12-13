@@ -1,5 +1,3 @@
-use std::i64;
-
 fn max_cap(batts: &[i64], k: usize) -> i64 {
     let n = batts.len();
     let mut items = Vec::with_capacity(k);
